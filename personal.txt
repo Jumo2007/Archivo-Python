@@ -1,0 +1,5 @@
+1, Ana, 25, F
+2, Carlos, 30, M
+3, Luisa, 28, F
+4, Felipe, 20, M
+Sarah,17,F,202020202
